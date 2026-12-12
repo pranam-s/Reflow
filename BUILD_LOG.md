@@ -844,7 +844,7 @@ rendered the file. The strict byte-equality test is unchanged and unweakened. Wh
 `mypy` (unpinned to one `python_version` since the 2026-08-23 numpy-stub incident, so it type-checks
 under whichever interpreter is actually running) correctly rejected it under the 3.11 job. Used
 `__getitem__` instead, which typeshed declares unconditionally. Regenerated the report via
-`uv run python -m reflow.report`; the validator still passes all ten checks. Full suite (866 tests)
+`uv run python -m reflow.report`; the validator still passes all ten checks. Full suite (868 tests)
 verified green on both 3.11 and 3.13, run strictly sequentially per this file's own 2026-08-23
 `.venv`-corruption entry.
 
@@ -910,7 +910,7 @@ and `reflow.signature`/`reflow.cluster` confirmed unreachable from the productio
 **Consequence.** `docs/style/README.md` now documents the `__init__.py` re-export convention explicitly
 instead of leaving it to be inferred by example; `docs/design.md` names its own technical debt with file
 references instead of a reader discovering it by tracing imports; `README.md` points at both. Full suite
-(866 tests) verified green, `ruff`/`mypy` clean, on both interpreters after every change in this entry, per
+(868 tests) verified green, `ruff`/`mypy` clean, on both interpreters after every change in this entry, per
 this file's own 2026-08-23 sequential-verification finding.
 
 **Why it is worth recording.** A repository that has clearly had an adversarial pass run against it, with
