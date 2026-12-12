@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Agent that clusters failed Razorpay payments into root causes and executes bounded recovery actions"
 readme = "README.md"
 authors = [
-    { name = "Pranam Srivastava", email = "pranamsrivastava28@gmail.com" }
+    { name = "Pranam Srivastava", email = "118719422+pranam-s@users.noreply.github.com" }
 ]
 requires-python = ">=3.11"
 dependencies = [
