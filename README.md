@@ -231,6 +231,6 @@ uv run pytest --cov --cov-report=term-missing
 
 CI (`.github/workflows/ci.yml`) runs exactly this, plus `uv run ty check .` (advisory
 only, per ADR-0001), on a Python 3.11 + 3.13 matrix, on every push and pull request.
-**866 tests, 99.65% branch coverage** (floor: 90%) on both interpreters, verified
+**868 tests** on both interpreters (coverage floor 90%), verified
 strictly sequentially per this project's own `.venv`-corruption finding
 (`BUILD_LOG.md`, 2026-08-23).
