@@ -1,6 +1,6 @@
 [project]
 name = "reflow"
-version = "0.1.1"
+version = "0.1.0"
 description = "Agent that triages failed Razorpay payments into root causes and executes bounded recovery actions"
 readme = "README.md"
 authors = [

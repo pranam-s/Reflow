@@ -1,9 +1,8 @@
 """Building the self-contained, accessible HTML pipeline report.
 
 **Accessible by construction, not decoration.** Every requirement this
-module satisfies is structural, not cosmetic, because neither of this
-project's two reviewers can eyeball a rendered page: the submitter is a
-screen-reader .
+module satisfies is structural, not cosmetic, because visual inspection
+alone cannot validate accessibility for assistive-technology users.
 
 - Semantic HTML5 landmarks (``<header>``, ``<nav>``, ``<main>``,
   ``<section>``, ``<footer>``), a single ``<h1>``, and heading levels that
