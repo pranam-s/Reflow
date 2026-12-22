@@ -892,7 +892,7 @@ regenerated `docs/reports/phase6_audit_trail.jsonl` as a side effect (it is writ
 run); every field except `recorded_at`/`record_hash`/`prev_hash` was verified byte-identical across all 503
 records by parsing both versions and diffing every field except the hash-chain timestamps. Confirmed no
 absolute path remains at HEAD under `docs/`, `README.md`, or `BUILD_LOG.md` afterward
-(historical occurrences were scrubbed in the v0.1.1 history rewrite).
+(historical occurrences were scrubbed in the recreation history rewrite).
 
 **Evidence, named rather than fixed.** Four structural findings did not get a code change, each for a
 stated reason, not silence: `reflow.eval` growing as seven independently-duplicated report generators
