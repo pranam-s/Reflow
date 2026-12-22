@@ -879,8 +879,8 @@ identical pattern worked for `reflow.policy`. `execute`, `audit`, `outcome`, and
 full surface in the same shape; `demo` and `report` deliberately do not (both are leaf CLI entry points
 with zero existing package-level consumers -- `docs/style/README.md` now states this convention and the
 `demo`/`report` exception in full). (2) Three committed reports (`docs/reports/phase5_policy.md`,
-`phase6_execution.md`, `phase7_simulation.md`) and their `.json` siblings disclosed the author's absolute
-local Windows path (`repo\...`) in provenance fields. Fixed at the source --
+`phase6_execution.md`, `phase7_simulation.md`) and their `.json` siblings disclosed a local absolute Windows path in provenance
+fields (since scrubbed from history and fixed at the source). Fixed at the source --
 `reflow.eval.policy`, `.execute`, and `.simulate` each gained a small `_relative_path` helper that renders
 a path relative to the repo root (POSIX-style, so it does not vary by host OS) instead of stringifying an
 absolute `Path` -- then all three artefact pairs were regenerated through their documented, $0,
@@ -891,7 +891,8 @@ distribution, guardrail fire counts, simulation outcomes) was byte-identical. Re
 regenerated `docs/reports/phase6_audit_trail.jsonl` as a side effect (it is written by the same benchmark
 run); every field except `recorded_at`/`record_hash`/`prev_hash` was verified byte-identical across all 503
 records by parsing both versions and diffing every field except the hash-chain timestamps. Confirmed no
-absolute path remains anywhere under `docs/`, `README.md`, or `BUILD_LOG.md` afterward.
+absolute path remains at HEAD under `docs/`, `README.md`, or `BUILD_LOG.md` afterward
+(historical occurrences were scrubbed in the v0.1.1 history rewrite).
 
 **Evidence, named rather than fixed.** Four structural findings did not get a code change, each for a
 stated reason, not silence: `reflow.eval` growing as seven independently-duplicated report generators

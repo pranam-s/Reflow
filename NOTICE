@@ -1,0 +1,16 @@
+reflow - third-party reference data
+====================================
+
+The MIT licence in LICENSE applies to reflow's own code and documentation.
+It does not apply to the following third-party reference material, which is
+included for provenance and interoperability:
+
+- data/razorpay_error_reasons.xlsx - Razorpay's published error-reason
+  spreadsheet (see src/reflow/taxonomy/provenance.py). Copyright remains
+  with Razorpay; no rights in that spreadsheet are granted by this repo.
+- Reason text derived from the spreadsheet and encoded in
+  src/reflow/corpus/reasons.py - short factual error descriptions sourced
+  from the same Razorpay reference data.
+
+Razorpay is a trademark of its owner. This project is not affiliated with
+or endorsed by Razorpay.

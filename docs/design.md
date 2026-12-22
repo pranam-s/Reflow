@@ -1227,8 +1227,8 @@ as designed and measured above. reflow's headline claim is comparable recovery (
 **Context**
 
 Deliverable 2 is a self-contained HTML report of the full pipeline's results, and it has
-to be genuinely accessible rather than decoratively styled, because neither of this
-project's two reviewers can eyeball a rendered page: the design process is assistive-technology-led, and his reviewing agent has no browser at all. The brief also requires the report
+to be genuinely accessible rather than decoratively styled, because visual inspection alone cannot establish that a
+rendered report is accessible. The brief also requires the report
 be validated programmatically in CI, naming `axe-core` (Node 24 is available in this
 environment) as the expected tool, with an explicit escape hatch: "if a full axe run in
 CI proves impractical, implement a real structural validator and say plainly what it
@@ -1351,8 +1351,8 @@ file. `docs/reports/phase8_report.html` passes every check this validator runs.
   per this project's first governing principle against claiming a result the evidence
   does not support.
 - **No programmatic validation at all, only manual visual review.** Rejected outright:
-  manual visual review is exactly what neither reviewer of this project can do (assistive-technology-led review), so it validates nothing for the actual
-  audience.
+  manual visual review alone validates nothing for
+  assistive-technology users.
 - **A contrast check that trusts a third-party colour library's opinion of "accessible"
   colours.** Rejected in favour of implementing the WCAG 2.1 formula directly: the
   formula is short, exact, and stated in the specification itself, so implementing it
@@ -1377,7 +1377,7 @@ file. `docs/reports/phase8_report.html` passes every check this validator runs.
 
 Two Mermaid diagrams (source under `docs/diagrams/`, also embedded in `README.md`) are the
 architecture documentation's primary visual artefacts, chosen over static images specifically
-because the project's the design process is assistive-technology-led and Mermaid source is itself readable
+because Mermaid source is itself readable
 text, not a picture a screen reader cannot describe.
 
 ### End-to-end pipeline

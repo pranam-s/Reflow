@@ -20,10 +20,8 @@ Each entry links to the source and states, in one line, how it applies in `reflo
   tests mirror the `src/reflow` package structure under `tests/`.
 - [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) — every commit
   message in this repository follows this format (`feat:`, `fix:`, `chore:`, ...).
-- [Keep a Changelog](https://keepachangelog.com) — this project shipped as a single
-  submission rather than through versioned user-facing releases, so no `CHANGELOG.md`
-  was needed; `BUILD_LOG.md` is this project's dated record of what changed and why. A
-  fork that starts cutting releases should add `CHANGELOG.md` in this format then.
+- [Keep a Changelog](https://keepachangelog.com) — this project records releases in `CHANGELOG.md` and GitHub
+  Releases; `BUILD_LOG.md` is the dated record of what changed and why.
 - [SemVer](https://semver.org) — `reflow.__version__` and the `pyproject.toml` project
   version follow semantic versioning as features land.
 

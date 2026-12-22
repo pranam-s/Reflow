@@ -11,6 +11,6 @@ something real to check. Clustering, recovery, and reporting logic
 land in later phases.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = ["__version__"]
