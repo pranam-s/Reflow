@@ -206,7 +206,7 @@ and an audit trail. Those four requirements shaped the architecture directly:
   rules that govern every decision above: results are never fitted to a headline, and
   design is written down and justified before code.
 
-### Architecture Decision Records
+### Architecture decision records
 
 | ADR | Decision |
 | --- | --- |
